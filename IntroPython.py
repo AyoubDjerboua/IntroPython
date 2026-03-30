@@ -8,3 +8,4 @@ if amount > 100:
 else :
     print("Stock insuffisant")
     print(f"Vous avez {amount} {product}")
+
