@@ -1,15 +1,18 @@
+import random
 
+def jeu() -> str :
+    choixJoueur1 = input("Choix du joueur 1 : Pierre, Feuille, Ciseaux ?")
+    choixJoueur2 = random.choice(["Pierre", "Feuille", "Ciseaux"])
 
-def jeu(joueur1 : str,joueur2 : str) -> str :
-    if joueur1 == joueur2:
+    if choixJoueur1 == choixJoueur2:
         return "Egalité";
-    elif joueur1 == "Feuille" and joueur2 == "Pierre" or  joueur1 == "Pierre" and joueur2 == "Ciseaux" or joueur1 == "Ciseaux" and joueur2 == "Feuille":
-        print ("Choix du joueur 1 : " + joueur1);
-        print ("Choix du joueur 2 : " + joueur2);
+    elif choixJoueur1 == "Feuille" and choixJoueur2 == "Pierre" or  choixJoueur1 == "Pierre" and choixJoueur2 == "Ciseaux" or choixJoueur1 == "Ciseaux" and choixJoueur2 == "Feuille":
+        print ("Choix du joueur 1 : " + choixJoueur1);
+        print ("Choix du joueur 2 : " + choixJoueur2);
         return "Joueur 1 a gagné !"
     else:
-        print("Choix du joueur 1 : " + joueur1);
-        print ("Choix du joueur 2 : " + joueur2);
+        print("Choix du joueur 1 : " + choixJoueur1);
+        print ("Choix du joueur 2 : " + choixJoueur2);
         return "Joueur 2 a gagné"
 
-print(jeu("Pierre", "Feuille"))
+print(jeu());
