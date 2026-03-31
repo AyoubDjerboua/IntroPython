@@ -1,8 +1,17 @@
 import random
 
 def jeu() -> str :
+
     choixJoueur1 = input("Choix du joueur 1 : Pierre, Feuille, Ciseaux ?")
+    choixJoueur1 = choixJoueur1.lower();
     choixJoueur2 = random.choice(["Pierre", "Feuille", "Ciseaux"])
+
+    while True:
+        if choixJoueur1 in ["pierre", "feuille", "ciseaux"]:
+            break;
+        else:
+            print("Choix invalide, veuillez choisir entre Pierre, Feuille ou Ciseaux.");
+            choixJoueur1 = input("Choix du joueur 1 : Pierre, Feuille, Ciseaux ?")
 
     if choixJoueur1 == choixJoueur2:
         return "Egalité";
